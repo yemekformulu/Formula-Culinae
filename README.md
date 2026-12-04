@@ -1,9 +1,12 @@
 # Formula Culinae
 
-GitHub Pages: ZIP içindeki dosyaları repository köküne yükleyin.
-
-## Karnabahar
-Türkçe web sayfası değişmemiş orijinal kaynak görselini gösterir. Türkçe PDF metin taslağıdır, birebir aktarım değildir. DE/EN dosyaları kaynak içerik temelinde çeviri taslaklarıdır. Kaynak görüntü yerel olarak indirilemediği için fotoğraf PDF dosyalarına gömülmedi. Web fotoğrafı uzak kaynağa bağlıdır.
+GitHub Pages: ZIP içindeki dosya ve klasörleri repository köküne yükleyin. index.html kökte olmalıdır.
 
 ## Yeni tarif
-recipes/_template klasörünü kopyalayın, recipe.js içeriğini düzenleyin, index.html içinde app.js öncesine yeni recipe.js script etiketini ekleyin.
+1. recipes/_template klasörünü kopyalayın, ör. recipes/mercimek.
+2. recipe.js içindeki id, tarih, fotoğraf yolu ve üç dilde içeriği düzenleyin.
+3. Fotoğrafı photo.jpg olarak tarif klasörüne koyun.
+4. index.html içinde app.js satırından önce `<script src="recipes/mercimek/recipe.js"></script>` ekleyin.
+5. Commit changes.
+
+Karnabahar fotoğrafı: kaynak görsel indirilemediği için uzaktaki sayfa görselinin fotoğraf bölümü CSS ile kırpılır. Yerel photo.jpg varsa öncelikle o kullanılır. Kaynak bağlantısı FOTO.txt içindedir. PDF klasörü isteğe bağlıdır; PDF bağlantıları otomatik eklenmez.
