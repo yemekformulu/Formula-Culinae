@@ -3,3 +3,6 @@
 
 /* Crop the original full-page scan to its photograph only. */
 .source-crop{position:relative;overflow:hidden;aspect-ratio:287/132;width:100%;}.photo .source-crop img{position:absolute;width:246.34%;max-width:none;max-height:none;height:auto;left:-125.09%;top:-501.52%;object-fit:initial;}
+
+/* Keep the recipe at a compact academic reading width. */
+.paper{width:100%;max-width:780px;margin-inline:auto;padding:32px}.articlehead h1{font-size:26px}.source-note{font:12px system-ui;color:#666;text-align:center;margin:16px 0 0}.tools{max-width:780px;margin-inline:auto;flex-wrap:wrap}.columns{font-size:14px;line-height:1.45}.columns h2{font-size:18px}@media(max-width:760px){.paper{padding:20px}.articlehead h1{font-size:23px}}@media print{.paper{max-width:none;padding:12mm}.columns{font-size:10pt}.source-note{display:none}}
