@@ -7,3 +7,5 @@ Türkçe web sayfası değişmemiş orijinal kaynak görselini gösterir. Türk�
 
 ## Yeni tarif
 recipes/_template klasörünü kopyalayın, recipe.js içeriğini düzenleyin, index.html içinde app.js öncesine yeni recipe.js script etiketini ekleyin.
+
+Ana sayfa varsayılan olarak açılır. Tarif arşivinden seçim yapın; Ana sayfa düğmesiyle geri dönün. Makarna taslağı tamamlanana kadar gizlidir.
